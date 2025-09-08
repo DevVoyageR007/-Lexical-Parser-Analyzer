@@ -1,0 +1,11 @@
+int a;
+float b;
+char c;
+a = 10;
+b = 5.5;
+c = 'X';
+// This is a single line comment
+a = 3.14;  
+/* This is a
+multi-line comment */
+c = 65;
